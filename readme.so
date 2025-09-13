@@ -1,0 +1,78 @@
+# AI Trip Planner
+
+An intelligent travel planning app that helps you create personalized itineraries, explore destinations on maps, and manage your trips with ease.
+
+## Features
+
+✅ AI-generated itineraries using Google Gemini APIs for personalized travel planning
+
+✅ Interactive map screen to explore destinations 🗺️
+
+✅ Trip management – create, manage & store trips in your account
+
+✅ Secure authentication & login system 🔐
+
+✅ Backend with Node.js + Express + MongoDB for seamless data handling
+
+
+## 🚀 Getting Started
+
+### 0 Clone the Repository
+```bash
+git clone https://github.com/HarshTondak/ai-trip-planner.git
+cd ai-trip-planner
+```
+
+### 1 Frontend Setup
+
+```bash
+# Install Dependencies
+npm install
+
+# Start the Expo development server
+npm start
+
+# Scan the QR code with the Expo Go app on your phone
+```
+
+### 2 Backend Setup (Node.js + Express + MongoDB)
+
+```bash
+cd api
+npm install
+npm start
+```
+
+## API Keys Setup
+
+### Google Gemini API (for itineraries)
+
+```bash
+- Go to Google AI Studio - https://aistudio.google.com
+- Create an API key and Add it to your .env file
+```
+
+### Google Maps API (for maps & places)
+
+```bash
+- Go to Google Cloud Console - https://console.cloud.google.com
+- Enable the following APIs:
+- Maps SDK for Android / iOS
+- Maps SDK for JavaScript
+- Places API
+- Geocoding API
+- Generate an API key and Add it to your env file.
+```
+
+### User Auth
+
+```bash
+- Authentication is managed using Clerk
+- https://dashboard.clerk.com/apps
+```
+
+```
+Manage all env variables from expo.config.js file, and access them using - 
+import Constants from "expo-constants";
+const mapsApiKey = Constants.expoConfig.extra.googleMapsApiKey;
+```
